@@ -8,5 +8,5 @@ The beautiful color combinations are done.
 ## Usage of AI ##
 I used AI at the place where I watched my code not getting applied, than I asked AI to make it correct.
 ## Screenshots ##
-![alt text](image.png)
-![alt text](image-1.png)
+<img width="1279" height="866" alt="image" src="https://github.com/user-attachments/assets/1df08bec-e0e6-487a-85cd-41b9de9bae76" />
+<img width="893" height="852" alt="image" src="https://github.com/user-attachments/assets/4efa6a8a-3861-4532-b295-362d4d7c4cf1" />
